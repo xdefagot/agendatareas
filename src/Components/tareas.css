@@ -1,0 +1,28 @@
+h1, h2 {
+    color: rgb(255, 255, 255);
+    font-family:'Courier New', Courier, monospace;
+    font-style:inherit;
+    font-weight: bold;
+}
+
+.card{
+    background-color: rgb(91, 140, 153);
+    width:600px;
+}
+
+.card2{
+padding-top: 20px;
+}
+
+
+
+.tareas {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+
+.estados{
+    font-weight: bold;
+}
